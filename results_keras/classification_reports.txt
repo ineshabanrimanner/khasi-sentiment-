@@ -1,0 +1,46 @@
+Logistic Regression
+              precision    recall  f1-score   support
+
+    negative       0.81      0.87      0.84       640
+     neutral       0.79      0.79      0.79       681
+    positive       0.89      0.83      0.86       680
+
+    accuracy                           0.83      2001
+   macro avg       0.83      0.83      0.83      2001
+weighted avg       0.83      0.83      0.83      2001
+
+
+Multinomial Naive Bayes
+              precision    recall  f1-score   support
+
+    negative       0.76      0.91      0.83       640
+     neutral       0.81      0.72      0.76       681
+    positive       0.86      0.81      0.83       680
+
+    accuracy                           0.81      2001
+   macro avg       0.81      0.81      0.81      2001
+weighted avg       0.81      0.81      0.81      2001
+
+
+SVM
+              precision    recall  f1-score   support
+
+    negative       0.82      0.85      0.84       640
+     neutral       0.79      0.77      0.78       681
+    positive       0.86      0.85      0.85       680
+
+    accuracy                           0.82      2001
+   macro avg       0.82      0.82      0.82      2001
+weighted avg       0.82      0.82      0.82      2001
+
+
+CNN
+              precision    recall  f1-score   support
+
+    negative       0.79      0.83      0.81       640
+     neutral       0.75      0.73      0.74       681
+    positive       0.85      0.83      0.84       680
+
+    accuracy                           0.80      2001
+   macro avg       0.80      0.80      0.80      2001
+weighted avg       0.80      0.80      0.80      2001
